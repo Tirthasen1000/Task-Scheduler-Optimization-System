@@ -1,0 +1,3 @@
+Completed Tasks: 3
+Missed Tasks: 2
+Total Profit: 310

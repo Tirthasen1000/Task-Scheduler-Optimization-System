@@ -1,0 +1,16 @@
+Task Name,Priority,Deadline,Execution Time,Profit
+Project Proposal,10,2,1,150
+Database Schema Design,9,3,2,120
+Backend API Development,10,5,3,200
+Frontend Integration,8,6,2,140
+Authentication Module,9,4,2,180
+Unit Testing,7,7,2,100
+Bug Fixing Sprint,8,5,1,130
+Code Review,6,6,1,80
+Deployment Setup,9,7,2,170
+Documentation,5,8,1,60
+Performance Optimization,10,6,2,220
+Security Audit,9,5,2,190
+Client Presentation,8,4,1,110
+Feature Enhancement,7,7,2,120
+Research & Analysis,6,8,3,90
